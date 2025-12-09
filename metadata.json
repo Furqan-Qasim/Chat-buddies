@@ -1,0 +1,5 @@
+{
+  "name": "Chat Buddies",
+  "description": "A dark-themed, realtime messaging app with built-in Kasoti 20Q game, user profiles, and reaction features.",
+  "requestFramePermissions": []
+}
